@@ -4,32 +4,37 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Anselme BOSCUS – Portfolio</title>
-  <style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
     /* ─── RESET & BASE ─────────────────────────────────────────── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      /* Thème clair : --green = couleur d'accent, --white = titres */
-      --green:   #2563eb;
-      --green2:  #06b6d4;
-      --dark:    #f6f8fc;
-      --dark2:   #eef3fb;
-      --dark3:   #e7eefa;
-      --card:    #ffffff;
-      --border:  #d8e1ef;
-      --text:    #334155;
-      --muted:   #64748b;
-      --white:   #0f172a;
-      --font:    'Segoe UI', system-ui, sans-serif;
-      --mono:    'Courier New', monospace;
+      /* Thème « Aurore » : --green = accent violet, --green2 = rose, --white = titres */
+      --green:   #6d28d9;
+      --green2:  #db2777;
+      --dark:    #f7f6fd;
+      --dark2:   rgba(244,241,253,.55);
+      --dark3:   #f1ecfd;
+      --card:    rgba(255,255,255,.66);
+      --border:  rgba(124,58,237,.14);
+      --text:    #3f3a55;
+      --muted:   #6e6987;
+      --white:   #1a1433;
+      --grad:    linear-gradient(120deg, #6d28d9 0%, #a21caf 50%, #db2777 100%);
+      --font:    'Inter', 'Segoe UI', system-ui, sans-serif;
+      --title:   'Space Grotesk', 'Inter', 'Segoe UI', sans-serif;
+      --mono:    'JetBrains Mono', 'Courier New', monospace;
     }
 
     html { scroll-behavior: smooth; }
 
     body {
       background:
-        radial-gradient(900px 500px at 90% -5%, rgba(6,182,212,.12), transparent 60%),
-        radial-gradient(800px 500px at -10% 20%, rgba(37,99,235,.10), transparent 60%),
+        radial-gradient(900px 500px at 90% -5%, rgba(219,39,119,.12), transparent 60%),
+        radial-gradient(800px 500px at -10% 20%, rgba(109,40,217,.10), transparent 60%),
         var(--dark);
       color: var(--text);
       font-family: var(--font);
@@ -70,7 +75,7 @@
       border-bottom: 1px solid var(--border);
       transition: box-shadow .3s;
     }
-    nav.scrolled { box-shadow: 0 0 20px rgba(37,99,235,0.1); }
+    nav.scrolled { box-shadow: 0 0 20px rgba(109,40,217,0.1); }
 
     .nav-logo {
       font-family: var(--mono);
@@ -142,8 +147,8 @@
       display: inline-flex;
       align-items: center;
       gap: .5rem;
-      background: rgba(37,99,235,.08);
-      border: 1px solid rgba(37,99,235,.3);
+      background: rgba(109,40,217,.08);
+      border: 1px solid rgba(109,40,217,.3);
       border-radius: 20px;
       padding: .35rem 1rem;
       font-size: .78rem;
@@ -233,7 +238,7 @@
       border: none;
     }
     .btn-primary:hover {
-      box-shadow: 0 0 24px rgba(37,99,235,.5);
+      box-shadow: 0 0 24px rgba(109,40,217,.5);
       transform: translateY(-2px);
     }
     .btn-outline {
@@ -242,7 +247,7 @@
       border: 1.5px solid var(--green);
     }
     .btn-outline:hover {
-      background: rgba(37,99,235,.08);
+      background: rgba(109,40,217,.08);
       transform: translateY(-2px);
     }
 
@@ -345,14 +350,14 @@
     .t-prompt { color: var(--green); }
     .t-cmd    { color: var(--white); }
     .t-out    { color: var(--muted); }
-    .t-val    { color: #0891b2; }
+    .t-val    { color: #db2777; }
 
     .terminal { background: #0f172a; border-color: #1e293b; box-shadow: 0 12px 30px rgba(15,23,42,.18); }
     .terminal-header { background: #1e293b; }
     .terminal-title, .t-out { color: #94a3b8; }
-    .t-prompt { color: #22d3ee; }
+    .t-prompt { color: #f472b6; }
     .t-cmd { color: #f1f5f9; }
-    .t-val { color: #93c5fd; }
+    .t-val { color: #c4b5fd; }
     .skill-card, .synthese-card, .veille-card, .edu-card, .accordion-item, .info-item,
     .contact-box, .entreprise-card, .veille-method, .ap-context-item {
       box-shadow: 0 1px 2px rgba(15,23,42,.05), 0 4px 14px rgba(15,23,42,.05);
@@ -374,9 +379,9 @@
       transition: border-color .3s, transform .3s, box-shadow .3s;
     }
     .skill-card:hover {
-      border-color: rgba(37,99,235,.4);
+      border-color: rgba(109,40,217,.4);
       transform: translateY(-4px);
-      box-shadow: 0 12px 30px rgba(37,99,235,.06);
+      box-shadow: 0 12px 30px rgba(109,40,217,.06);
     }
     .skill-card-title {
       font-size: .75rem;
@@ -435,7 +440,7 @@
     .cert-tag.active {
       border-color: var(--green);
       color: var(--green);
-      background: rgba(37,99,235,.06);
+      background: rgba(109,40,217,.06);
     }
     .cert-tag.wip {
       border-color: #d97706;
@@ -475,7 +480,7 @@
       background: var(--green);
       border-radius: 50%;
       border: 3px solid var(--dark);
-      box-shadow: 0 0 0 4px rgba(37,99,235,.15);
+      box-shadow: 0 0 0 4px rgba(109,40,217,.15);
     }
     .timeline-date {
       font-family: var(--mono);
@@ -499,8 +504,8 @@
       gap: .4rem;
     }
     .tl-badge {
-      background: rgba(37,99,235,.1);
-      border: 1px solid rgba(37,99,235,.2);
+      background: rgba(109,40,217,.1);
+      border: 1px solid rgba(109,40,217,.2);
       border-radius: 3px;
       padding: .1rem .5rem;
       font-size: .7rem;
@@ -547,8 +552,8 @@
     }
     .accordion-item:hover,
     .accordion-item.open {
-      border-color: rgba(37,99,235,.35);
-      box-shadow: 0 0 20px rgba(37,99,235,.05);
+      border-color: rgba(109,40,217,.35);
+      box-shadow: 0 0 20px rgba(109,40,217,.05);
     }
     .accordion-trigger {
       width: 100%;
@@ -563,14 +568,14 @@
       font-family: var(--font);
       transition: background .2s;
     }
-    .accordion-trigger:hover { background: rgba(37,99,235,.03); }
+    .accordion-trigger:hover { background: rgba(109,40,217,.03); }
 
     .acc-dot {
       width: 12px; height: 12px;
       background: var(--green);
       border-radius: 50%;
       flex-shrink: 0;
-      box-shadow: 0 0 8px rgba(37,99,235,.4);
+      box-shadow: 0 0 8px rgba(109,40,217,.4);
     }
     .acc-title {
       flex: 1;
@@ -633,14 +638,14 @@
       font-size: .72rem;
       font-family: var(--mono);
       color: var(--green);
-      border: 1px solid rgba(37,99,235,.2);
+      border: 1px solid rgba(109,40,217,.2);
     }
     .acc-link {
       display: inline-flex;
       align-items: center;
       gap: .4rem;
-      background: rgba(37,99,235,.06);
-      border: 1px solid rgba(37,99,235,.25);
+      background: rgba(109,40,217,.06);
+      border: 1px solid rgba(109,40,217,.25);
       border-radius: 6px;
       padding: .4rem .9rem;
       font-size: .78rem;
@@ -651,7 +656,7 @@
       transition: background .2s, border-color .2s;
     }
     .acc-link:hover {
-      background: rgba(37,99,235,.12);
+      background: rgba(109,40,217,.12);
       border-color: var(--green);
     }
     .acc-link svg { width: 14px; height: 14px; }
@@ -673,7 +678,7 @@
       padding: 1.8rem;
       transition: border-color .3s, transform .3s;
     }
-    .edu-card:hover { border-color: rgba(37,99,235,.4); transform: translateY(-3px); }
+    .edu-card:hover { border-color: rgba(109,40,217,.4); transform: translateY(-3px); }
     .edu-school {
       font-size: .75rem;
       color: var(--green);
@@ -739,7 +744,7 @@
     .contact-link:hover {
       border-color: var(--green);
       color: var(--green);
-      background: rgba(37,99,235,.05);
+      background: rgba(109,40,217,.05);
     }
     .contact-link svg { width: 16px; height: 16px; }
 
@@ -762,8 +767,8 @@
       50%       { opacity: 0; }
     }
     @keyframes pulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(37,99,235,.5); }
-      70%       { box-shadow: 0 0 0 7px rgba(37,99,235,0); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(109,40,217,.5); }
+      70%       { box-shadow: 0 0 0 7px rgba(109,40,217,0); }
     }
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(30px); }
@@ -801,9 +806,9 @@
       border-radius: 2px 0 0 2px;
     }
     .synthese-card:hover {
-      border-color: rgba(37,99,235,.35);
+      border-color: rgba(109,40,217,.35);
       transform: translateY(-3px);
-      box-shadow: 0 10px 25px rgba(37,99,235,.06);
+      box-shadow: 0 10px 25px rgba(109,40,217,.06);
     }
     .synthese-icon {
       font-size: 1.6rem;
@@ -828,8 +833,8 @@
       letter-spacing: .5px;
     }
     .synthese-projects span {
-      background: rgba(37,99,235,.08);
-      border: 1px solid rgba(37,99,235,.2);
+      background: rgba(109,40,217,.08);
+      border: 1px solid rgba(109,40,217,.2);
       border-radius: 4px;
       padding: .15rem .5rem;
       margin-right: .3rem;
@@ -864,7 +869,7 @@
       transition: border-color .3s, transform .3s;
     }
     .veille-card:hover {
-      border-color: rgba(37,99,235,.35);
+      border-color: rgba(109,40,217,.35);
       transform: translateY(-3px);
     }
     .veille-card-header {
@@ -1091,6 +1096,78 @@
       .nav-links.open { display: flex; }
       .hamburger { display: flex; }
     }
+
+    /* ─── THÈME AURORE ─────────────────────────────────────────── */
+    body {
+      background:
+        radial-gradient(700px 520px at 88% -4%, rgba(219,39,119,.16), transparent 62%),
+        radial-gradient(760px 560px at -8% 12%, rgba(109,40,217,.16), transparent 62%),
+        radial-gradient(900px 600px at 50% 110%, rgba(167,139,250,.14), transparent 60%),
+        var(--dark);
+      background-attachment: fixed;
+    }
+    body::before, body::after {
+      content: ""; position: fixed; z-index: 0; pointer-events: none;
+      width: 520px; height: 520px; border-radius: 50%; filter: blur(90px); opacity: .32;
+    }
+    body::before { top: 28%; right: -160px; background: #c084fc; animation: drift 22s ease-in-out infinite alternate; }
+    body::after  { bottom: -120px; left: -140px; background: #f9a8d4; animation: drift 26s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translate(0,0) scale(1); } to { transform: translate(-60px,-40px) scale(1.12); } }
+    @media (prefers-reduced-motion: reduce) { body::before, body::after { animation: none; } }
+    section, footer { position: relative; z-index: 1; }
+
+    h1, h2, h3, .hero-name, .section-title, .nav-logo, .acc-title, .timeline-role, .veille-card-title {
+      font-family: var(--title);
+      letter-spacing: -.01em;
+    }
+    .hero-name { font-weight: 700; letter-spacing: -.03em; }
+    .hero-name .accent, .section-title {
+      background: var(--grad);
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent;
+    }
+    .section-title { font-weight: 700; padding-bottom: .1em; }
+    .section-line { background: var(--grad); width: 64px; }
+    .section-label { color: #a21caf; }
+
+    nav {
+      background: rgba(255,255,255,.6);
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+      border-bottom: 1px solid rgba(255,255,255,.7);
+      box-shadow: 0 6px 30px rgba(76,29,149,.06);
+    }
+    .nav-logo { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 700; }
+    .nav-logo span { color: var(--white); -webkit-text-fill-color: var(--white); }
+    .nav-links a::after { background: var(--grad); }
+
+    .terminal, .accordion-item, .entreprise-card, .skill-card, .ap-context-item, .info-item,
+    .contact-box, .edu-card, .veille-method, .veille-card, .synthese-card {
+      backdrop-filter: blur(16px) saturate(150%);
+      -webkit-backdrop-filter: blur(16px) saturate(150%);
+      border-color: rgba(255,255,255,.75) !important;
+      box-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 10px 34px rgba(76,29,149,.08);
+      border-radius: 16px;
+    }
+    .skill-card:hover, .veille-card:hover, .synthese-card:hover, .edu-card:hover, .accordion-item:hover {
+      box-shadow: 0 1px 0 rgba(255,255,255,.8) inset, 0 16px 44px rgba(109,40,217,.16);
+    }
+
+    .btn { border-radius: 999px; }
+    .btn-primary { background: var(--grad); box-shadow: 0 8px 24px rgba(162,28,175,.28); }
+    .btn-primary:hover { box-shadow: 0 12px 32px rgba(162,28,175,.4); }
+    .btn-outline { background: rgba(255,255,255,.55); backdrop-filter: blur(10px); border-color: rgba(109,40,217,.45); }
+
+    .tag, .acc-tag, .skill-chip {
+      background: rgba(255,255,255,.6);
+      border: 1px solid rgba(109,40,217,.16);
+      border-radius: 999px;
+      color: #5b21b6;
+    }
+    .acc-link { border-radius: 999px; }
+    .timeline-dot, .acc-dot { background: var(--grad) !important; }
+    ::-webkit-scrollbar-thumb { background: var(--grad); }
+    ::selection { background: #a21caf; color: #fff; }
   </style>
 </head>
 <body>
@@ -2133,12 +2210,12 @@
 
     <!-- ── PARTIE 3 : Contexte et enseignements ─────────────── -->
     <div style="margin-bottom:2.5rem">
-      <h3 style="font-family:var(--mono);font-size:.8rem;color:#0891b2;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">03 — Contexte et enseignements</h3>
+      <h3 style="font-family:var(--mono);font-size:.8rem;color:#db2777;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">03 — Contexte et enseignements</h3>
       <div class="veille-grid">
 
-        <div class="veille-card" style="border-color:rgba(8,145,178,.25)">
+        <div class="veille-card" style="border-color:rgba(219,39,119,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(8,145,178,.1)">🇫🇷</div>
+            <div class="veille-card-icon" style="background:rgba(219,39,119,.1)">🇫🇷</div>
             <div>
               <div class="veille-card-title">Une menace « grave et inédit »</div>
               <div class="veille-card-sub">Contexte national</div>
@@ -2149,9 +2226,9 @@
         </div>
 
 
-        <div class="veille-card" style="border-color:rgba(8,145,178,.25)">
+        <div class="veille-card" style="border-color:rgba(219,39,119,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(8,145,178,.1)">🛠️</div>
+            <div class="veille-card-icon" style="background:rgba(219,39,119,.1)">🛠️</div>
             <div>
               <div class="veille-card-title">Ce que j'en retiens</div>
               <div class="veille-card-sub">Lien avec mon métier</div>
@@ -2215,7 +2292,7 @@
       <div class="edu-degree">Technicien d'assistance en informatique</div>
       <div class="edu-period">Janvier 2024 – Mai 2024</div>
     </div>
-    <div class="edu-card" style="border-color:rgba(37,99,235,.3); background:rgba(37,99,235,.03)">
+    <div class="edu-card" style="border-color:rgba(109,40,217,.3); background:rgba(109,40,217,.03)">
       <div class="edu-school" style="color:#d97706">🔎 En cours</div>
       <div class="edu-degree">CCNA</div>
       <div class="edu-period">Certification Cisco, en préparation</div>
