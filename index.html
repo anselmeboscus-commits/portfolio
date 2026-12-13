@@ -1185,6 +1185,25 @@
     .section-label { color: #f0abfc; }
     .hero-desc, .acc-desc, .ent-desc { color: #f1edfb; }
     .ap-intro p, .veille-intro { text-shadow: 0 1px 12px rgba(12,9,24,.6); }
+
+    /* ─── TABLEAU DE SYNTHÈSE E5 ─────────────────────────────────── */
+    .syn-table-wrap { max-width: 1100px; margin: 3.5rem auto 0; }
+    .syn-table-title { font-family: var(--title); font-size: 1.35rem; color: var(--white); margin-bottom: .3rem; }
+    .syn-table-lead { color: var(--muted); margin-bottom: 1.2rem; }
+    .syn-scroll { overflow-x: auto; border-radius: 16px; border: 1px solid rgba(196,181,253,.14); background: var(--card); backdrop-filter: blur(16px); }
+    .syn-table { width: 100%; border-collapse: collapse; min-width: 860px; font-size: .9rem; }
+    .syn-table th, .syn-table td { padding: .85rem .7rem; border-bottom: 1px solid rgba(196,181,253,.12); text-align: center; vertical-align: middle; }
+    .syn-table thead th { font-size: .74rem; font-weight: 600; color: #e9e3ff; line-height: 1.35; background: rgba(139,92,246,.12); }
+    .syn-table thead th:first-child, .syn-table tbody th { text-align: left; }
+    .syn-table tbody th a { color: var(--white); font-weight: 600; text-decoration: none; font-family: var(--title); }
+    .syn-table tbody th a:hover { color: #f0abfc; }
+    .syn-table tbody th span { display: block; font-weight: 400; font-size: .8rem; color: var(--muted); margin-top: .15rem; }
+    .syn-table tbody tr:last-child th, .syn-table tbody tr:last-child td { border-bottom: none; }
+    .syn-table tbody th, .syn-table thead th:first-child { min-width: 250px; }
+    .syn-period { white-space: nowrap; color: var(--text); font-size: .82rem; }
+    .syn-mark { font-size: 1.1rem; background: linear-gradient(120deg,#c4b5fd,#f9a8d4); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .syn-dl { display: flex; gap: .8rem; flex-wrap: wrap; margin-top: 1.2rem; }
+    .syn-dl .acc-link { display: inline-flex; }
   </style>
 </head>
 <body>
@@ -1454,6 +1473,35 @@
       </div>
     </div>
 
+  </div>
+  <div class="syn-table-wrap">
+    <h3 class="syn-table-title">Tableau de synthèse — épreuve E5</h3>
+    <p class="syn-table-lead">Mes réalisations professionnelles et les compétences du bloc 1 qu'elles mobilisent.</p>
+    <div class="syn-scroll">
+      <table class="syn-table">
+        <thead>
+          <tr><th scope="col">Réalisation</th><th scope="col">Période</th><th scope="col">Gérer le patrimoine informatique</th><th scope="col">Répondre aux incidents et aux demandes d’assistance et d’évolution</th><th scope="col">Développer la présence en ligne de l’organisation</th><th scope="col">Travailler en mode projet</th><th scope="col">Mettre à disposition des utilisateurs un service informatique</th><th scope="col">Organiser son développement professionnel</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><a href="#professionnel">Projet AP BioTech</a><span>Entreprise simulée : réseau, AD/DNS/DHCP, GPO, GLPI</span></th>
+            <td class="syn-period">Janv. – mars 2026</td><td class="syn-mark">●</td><td class="syn-mark">●</td><td class="syn-mark"></td><td class="syn-mark">●</td><td class="syn-mark">●</td><td class="syn-mark"></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projet-docker">Projet Docker</a><span>Infrastructure de services conteneurisée et sécurisée</span></th>
+            <td class="syn-period">Oct. – déc. 2026</td><td class="syn-mark">●</td><td class="syn-mark"></td><td class="syn-mark"></td><td class="syn-mark">●</td><td class="syn-mark">●</td><td class="syn-mark">●</td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#projet-axione">Stage Axione</a><span>Tableau de bord de pilotage (Excel, VBA) et management visuel</span></th>
+            <td class="syn-period">Avril – juin 2026</td><td class="syn-mark"></td><td class="syn-mark">●</td><td class="syn-mark"></td><td class="syn-mark">●</td><td class="syn-mark">●</td><td class="syn-mark"></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="syn-dl">
+      <a href="documents/Tableau_synthese_E5_BOSCUS_Anselme.pdf" class="acc-link" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Tableau de synthèse (.pdf)</a>
+      <a href="documents/Tableau_synthese_E5_BOSCUS_Anselme.xlsx" class="acc-link"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Tableau de synthèse (.xlsx)</a>
+    </div>
   </div>
 </section>
 
