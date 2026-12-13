@@ -1007,6 +1007,8 @@
     /* ─── AP / MISSIONS ──────────────────────────────────────────── */
     #professionnel { background: var(--dark2); max-width: 100%; }
     #projet-docker { max-width: 100%; }
+    .nav-links a { white-space: nowrap; }
+    #projet-axione { max-width: 100%; }
     .ap-intro .acc-link { display: inline-flex; }
     .ap-intro {
       max-width: 1100px;
@@ -1070,6 +1072,25 @@
       .about-info { grid-template-columns: 1fr; }
       section { padding: 70px 1.2rem; }
     }
+    @media (max-width: 1320px) and (min-width: 1051px) {
+      .nav-links { gap: 1.1rem; }
+      .nav-links a { font-size: .74rem; letter-spacing: .5px; }
+    }
+    @media (max-width: 1050px) {
+      nav { padding: 0 1.2rem; }
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 64px; left: 0; right: 0;
+        background: var(--dark);
+        border-bottom: 1px solid var(--border);
+        padding: 1.5rem 2rem;
+        gap: 1.5rem;
+      }
+      .nav-links.open { display: flex; }
+      .hamburger { display: flex; }
+    }
   </style>
 </head>
 <body>
@@ -1086,7 +1107,8 @@
     <li><a href="#synthese">Synthèse</a></li>
     <li><a href="#experience">Expériences</a></li>
     <li><a href="#professionnel">AP BioTech</a></li>
-    <li><a href="#projet-docker">Projet Docker</a></li>
+    <li><a href="#projet-docker">Docker</a></li>
+    <li><a href="#projet-axione">Axione</a></li>
     <li><a href="#veille">Veille</a></li>
     <li><a href="#education">Formation</a></li>
     <li><a href="#contact">CV</a></li>
@@ -1393,6 +1415,7 @@
           <li>Analyse des besoins du service Réseaux Fixes / Indoor / Maintenance pour identifier les KPI prioritaires.</li>
           <li>Conception et déploiement d'un système de management visuel affiché sur écrans (open-space) pour le suivi en temps réel.</li>
           <li>Intégration et automatisation des données issues de Power BI et fichiers Excel avancés (macros).</li>
+          <li>Automatisation en VBA du tableau de bord de pilotage de production de l'équipe MSC (<a href="#projet-axione">voir le projet</a>).</li>
           <li>Création d'interfaces visuelles ergonomiques selon des principes UX/UI.</li>
         </ul>
       </div>
@@ -1838,6 +1861,166 @@
           <a href="documents/projet-docker/Projet_Docker_Etape_7.pdf" class="acc-link" target="_blank">
             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Compte rendu de l'étape 7 (.pdf)
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── PROJET AXIONE ─────────────────────────────────────────── -->
+<section id="projet-axione">
+  <div class="section-header" style="text-align:center">
+    <span class="section-label">// projet de stage</span>
+    <h2 class="section-title">Tableau de bord de pilotage de production</h2>
+    <div class="section-line" style="margin:.8rem auto 0"></div>
+  </div>
+
+  <div class="ap-intro">
+    <p>Pendant mon stage chez <strong style="color:var(--white)">Axione</strong>, j'ai transformé le classeur Excel de suivi de production de l'équipe MSC en un outil de pilotage semi-automatique : les indicateurs se recalculent à partir des données saisies et le tableau de bord se redessine en un clic grâce au code VBA que j'ai écrit. Les informations de l'entreprise sont floutées dans les comptes rendus.</p>
+    <div class="ap-context">
+      <div class="ap-context-item">
+        <span class="ctx-label">Contexte</span>
+        <span class="ctx-value">Stage BTS SIO SISR</span>
+      </div>
+      <div class="ap-context-item">
+        <span class="ctx-label">Période</span>
+        <span class="ctx-value">Avril – Juin 2026</span>
+      </div>
+      <div class="ap-context-item">
+        <span class="ctx-label">Environnement</span>
+        <span class="ctx-value">Excel · VBA</span>
+      </div>
+      <div class="ap-context-item">
+        <span class="ctx-label">Domaine</span>
+        <span class="ctx-value">Automatisation &amp; support utilisateur</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="accordion-wrap">
+
+    <!-- PARTIE 1 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Partie 1 — Contexte, besoin et architecture</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Le classeur de suivi de production de l'équipe MSC était rempli à la main, avec l'année écrite en dur dans les formules. J'ai réorganisé l'outil en quatre étages : saisie, agrégation, préparation et restitution, pour que les données circulent toujours des feuilles sources vers le tableau de bord.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">Analyse du besoin</span>
+            <span class="acc-tag">Architecture</span>
+            <span class="acc-tag">Excel .xlsm</span>
+            <span class="acc-tag">KPI</span>
+          </div>
+          <a href="documents/projet-axione/Axione_Pilotage_Partie_1.pdf" class="acc-link" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Compte rendu de la partie 1 (.pdf)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTIE 2 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Partie 2 — Calcul des montants et des comptages</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Environ 650 formules consolident les montants commandés, réels et la marge nette par site et par mois, et comptent les projets (EB reçues, fins de travaux, clôtures). Toutes s'appuient sur une seule cellule d'année : changer d'année ne demande plus de « remplacer tout ».</p>
+          <div class="acc-tags">
+            <span class="acc-tag">SOMME.SI.ENS</span>
+            <span class="acc-tag">SOMMEPROD</span>
+            <span class="acc-tag">NB.SI.ENS</span>
+            <span class="acc-tag">FIN.MOIS</span>
+          </div>
+          <a href="documents/projet-axione/Axione_Pilotage_Partie_2.pdf" class="acc-link" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Compte rendu de la partie 2 (.pdf)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTIE 3 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Partie 3 — Tableau de bord et graphiques</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Six listes déroulantes choisissent le mois, l'année et le mode « Mois » ou « Cumulatif ». Le tableau de bord affiche la commande et le réel par site, la marge nette face à un objectif de 7 %, l'activité mensuelle et la durée de chaque projet.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">Listes déroulantes</span>
+            <span class="acc-tag">CHOISIR / EQUIV</span>
+            <span class="acc-tag">Graphiques</span>
+            <span class="acc-tag">Mode cumulatif</span>
+          </div>
+          <a href="documents/projet-axione/Axione_Pilotage_Partie_3.pdf" class="acc-link" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Compte rendu de la partie 3 (.pdf)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTIE 4 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Partie 4 — Automatisation en VBA</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Un bouton lance mon code VBA : il reconstruit la liste des projets clôturés, applique les filtres, supprime les anciens graphiques et redessine les nouveaux. Un événement de feuille recopie l'année choisie vers la cellule de référence du moteur de calcul.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">VBA</span>
+            <span class="acc-tag">Macros</span>
+            <span class="acc-tag">Worksheet_Change</span>
+            <span class="acc-tag">Automatisation</span>
+          </div>
+          <a href="documents/projet-axione/Axione_Pilotage_Partie_4.pdf" class="acc-link" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Compte rendu de la partie 4 (.pdf)
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTIE 5 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Partie 5 — Utilisation, passation et bilan</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">L'outil s'utilise en quatre gestes, sans savoir programmer. J'ai rédigé un guide de reprise et une documentation technique pour la personne qui me succède, et relevé les points à corriger et les améliorations possibles.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">Documentation</span>
+            <span class="acc-tag">Passation</span>
+            <span class="acc-tag">Support utilisateur</span>
+            <span class="acc-tag">Bilan</span>
+          </div>
+          <a href="documents/projet-axione/Axione_Pilotage_Partie_5.pdf" class="acc-link" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Compte rendu de la partie 5 (.pdf)
           </a>
         </div>
       </div>
