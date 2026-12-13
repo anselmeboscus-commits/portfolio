@@ -389,6 +389,16 @@
       align-items: center;
       gap: .5rem;
     }
+    .skill-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .skill-chip {
+      background: var(--dark3);
+      border: 1px solid var(--border);
+      color: var(--white);
+      border-radius: 6px;
+      padding: .3rem .7rem;
+      font-size: .82rem;
+      font-weight: 500;
+    }
     .skill-list { display: flex; flex-direction: column; gap: .9rem; }
     .skill-item {}
     .skill-info {
@@ -1192,64 +1202,69 @@
   <div class="skills-grid">
 
     <div class="skill-card">
-      <div class="skill-card-title">🛡️ Sécurité & Réseaux</div>
-      <div class="skill-list">
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">Cisco / Firewall</span><span class="skill-pct">80%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="80"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">Wireshark / Supervision</span><span class="skill-pct">75%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="75"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">VLAN / Routage</span><span class="skill-pct">80%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="80"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">DHCP / DNS</span><span class="skill-pct">85%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="85"></div></div>
-        </div>
+      <div class="skill-card-title">🌐 Réseaux</div>
+      <div class="skill-chips">
+        <span class="skill-chip">Cisco IOS</span>
+        <span class="skill-chip">VLAN et routage inter-VLAN</span>
+        <span class="skill-chip">DHCP</span>
+        <span class="skill-chip">TCP/IP</span>
+        <span class="skill-chip">Découpage VLSM</span>
+        <span class="skill-chip">Packet Tracer</span>
       </div>
     </div>
 
     <div class="skill-card">
-      <div class="skill-card-title">🖥️ Systèmes & Virtualisation</div>
-      <div class="skill-list">
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">Windows Server / AD</span><span class="skill-pct">85%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="85"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">VirtualBox / VMware / Hyper-V</span><span class="skill-pct">85%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="85"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">Ubuntu / Linux</span><span class="skill-pct">70%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="70"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">GLPI</span><span class="skill-pct">70%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="70"></div></div>
-        </div>
+      <div class="skill-card-title">🖥️ Systèmes</div>
+      <div class="skill-chips">
+        <span class="skill-chip">Windows Server</span>
+        <span class="skill-chip">Active Directory</span>
+        <span class="skill-chip">GPO</span>
+        <span class="skill-chip">DNS / DHCP</span>
+        <span class="skill-chip">Droits NTFS</span>
+        <span class="skill-chip">Linux (Ubuntu)</span>
       </div>
     </div>
 
     <div class="skill-card">
-      <div class="skill-card-title">💻 Développement & Scripting</div>
-      <div class="skill-list">
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">PowerShell</span><span class="skill-pct">75%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="75"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">Python</span><span class="skill-pct">55%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="55"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">Git / GitHub</span><span class="skill-pct">65%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="65"></div></div>
-        </div>
+      <div class="skill-card-title">🛡️ Sécurité</div>
+      <div class="skill-chips">
+        <span class="skill-chip">pfSense / OPNsense</span>
+        <span class="skill-chip">Wazuh (SIEM)</span>
+        <span class="skill-chip">Wireshark</span>
+        <span class="skill-chip">Reverse proxy et HTTPS</span>
+        <span class="skill-chip">Trivy</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-card-title">📊 Supervision & support</div>
+      <div class="skill-chips">
+        <span class="skill-chip">Zabbix</span>
+        <span class="skill-chip">Uptime Kuma</span>
+        <span class="skill-chip">GLPI (inventaire)</span>
+        <span class="skill-chip">Ticketing ITIL</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-card-title">📦 Virtualisation & conteneurs</div>
+      <div class="skill-chips">
+        <span class="skill-chip">Docker / Docker Compose</span>
+        <span class="skill-chip">VMware Workstation</span>
+        <span class="skill-chip">Hyper-V</span>
+        <span class="skill-chip">VirtualBox</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-card-title">⚙️ Scripting & automatisation</div>
+      <div class="skill-chips">
+        <span class="skill-chip">PowerShell</span>
+        <span class="skill-chip">Python (bases)</span>
+        <span class="skill-chip">VBA</span>
+        <span class="skill-chip">Git / GitHub</span>
+        <span class="skill-chip">Excel avancé</span>
+        <span class="skill-chip">Power BI</span>
       </div>
     </div>
 
