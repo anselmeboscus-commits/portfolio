@@ -9,16 +9,17 @@
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --green:   #39ff14;
-      --green2:  #00c853;
-      --dark:    #0a0a0f;
-      --dark2:   #111118;
-      --dark3:   #1a1a26;
-      --card:    #14141e;
-      --border:  #2a2a3a;
-      --text:    #c8d0e0;
-      --muted:   #6b7280;
-      --white:   #f0f4ff;
+      /* Thème clair : --green = couleur d'accent, --white = titres */
+      --green:   #2563eb;
+      --green2:  #06b6d4;
+      --dark:    #f6f8fc;
+      --dark2:   #eef3fb;
+      --dark3:   #e7eefa;
+      --card:    #ffffff;
+      --border:  #d8e1ef;
+      --text:    #334155;
+      --muted:   #64748b;
+      --white:   #0f172a;
       --font:    'Segoe UI', system-ui, sans-serif;
       --mono:    'Courier New', monospace;
     }
@@ -26,14 +27,17 @@
     html { scroll-behavior: smooth; }
 
     body {
-      background: var(--dark);
+      background:
+        radial-gradient(900px 500px at 90% -5%, rgba(6,182,212,.12), transparent 60%),
+        radial-gradient(800px 500px at -10% 20%, rgba(37,99,235,.10), transparent 60%),
+        var(--dark);
       color: var(--text);
       font-family: var(--font);
       line-height: 1.7;
       overflow-x: hidden;
     }
 
-    ::selection { background: var(--green); color: #000; }
+    ::selection { background: var(--green); color: #fff; }
 
     /* ─── SCROLLBAR ─────────────────────────────────────────────── */
     ::-webkit-scrollbar { width: 6px; }
@@ -41,7 +45,8 @@
     ::-webkit-scrollbar-thumb { background: var(--green); border-radius: 3px; }
 
     /* ─── CANVAS PARTICLES ──────────────────────────────────────── */
-    #matrix-canvas {
+    #matrix-canvas { display: none; }
+    #matrix-canvas-old {
       position: fixed;
       top: 0; left: 0;
       width: 100%; height: 100%;
@@ -60,12 +65,12 @@
       justify-content: space-between;
       padding: 0 2.5rem;
       height: 64px;
-      background: rgba(10,10,15,0.85);
+      background: rgba(255,255,255,0.85);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
       transition: box-shadow .3s;
     }
-    nav.scrolled { box-shadow: 0 0 20px rgba(57,255,20,0.1); }
+    nav.scrolled { box-shadow: 0 0 20px rgba(37,99,235,0.1); }
 
     .nav-logo {
       font-family: var(--mono);
@@ -137,8 +142,8 @@
       display: inline-flex;
       align-items: center;
       gap: .5rem;
-      background: rgba(57,255,20,.08);
-      border: 1px solid rgba(57,255,20,.3);
+      background: rgba(37,99,235,.08);
+      border: 1px solid rgba(37,99,235,.3);
       border-radius: 20px;
       padding: .35rem 1rem;
       font-size: .78rem;
@@ -161,7 +166,11 @@
       line-height: 1.05;
       margin-bottom: .5rem;
     }
-    .hero-name .accent { color: var(--green); }
+    .hero-name .accent {
+      background: linear-gradient(90deg, var(--green), var(--green2));
+      -webkit-background-clip: text; background-clip: text;
+      color: transparent;
+    }
 
     .hero-title {
       font-family: var(--mono);
@@ -219,12 +228,12 @@
       letter-spacing: .5px;
     }
     .btn-primary {
-      background: var(--green);
-      color: #000;
+      background: linear-gradient(90deg, var(--green), var(--green2));
+      color: #fff;
       border: none;
     }
     .btn-primary:hover {
-      box-shadow: 0 0 24px rgba(57,255,20,.5);
+      box-shadow: 0 0 24px rgba(37,99,235,.5);
       transform: translateY(-2px);
     }
     .btn-outline {
@@ -233,7 +242,7 @@
       border: 1.5px solid var(--green);
     }
     .btn-outline:hover {
-      background: rgba(57,255,20,.08);
+      background: rgba(37,99,235,.08);
       transform: translateY(-2px);
     }
 
@@ -336,7 +345,19 @@
     .t-prompt { color: var(--green); }
     .t-cmd    { color: var(--white); }
     .t-out    { color: var(--muted); }
-    .t-val    { color: #60a5fa; }
+    .t-val    { color: #0891b2; }
+
+    .terminal { background: #0f172a; border-color: #1e293b; box-shadow: 0 12px 30px rgba(15,23,42,.18); }
+    .terminal-header { background: #1e293b; }
+    .terminal-title, .t-out { color: #94a3b8; }
+    .t-prompt { color: #22d3ee; }
+    .t-cmd { color: #f1f5f9; }
+    .t-val { color: #93c5fd; }
+    .skill-card, .synthese-card, .veille-card, .edu-card, .accordion-item, .info-item,
+    .contact-box, .entreprise-card, .veille-method, .ap-context-item {
+      box-shadow: 0 1px 2px rgba(15,23,42,.05), 0 4px 14px rgba(15,23,42,.05);
+    }
+    .section-line { width: 60px; background: linear-gradient(90deg, var(--green), var(--green2)); }
 
     /* ─── SKILLS ────────────────────────────────────────────────── */
     #skills { padding-top: 80px; padding-bottom: 80px; }
@@ -353,9 +374,9 @@
       transition: border-color .3s, transform .3s, box-shadow .3s;
     }
     .skill-card:hover {
-      border-color: rgba(57,255,20,.4);
+      border-color: rgba(37,99,235,.4);
       transform: translateY(-4px);
-      box-shadow: 0 12px 30px rgba(57,255,20,.06);
+      box-shadow: 0 12px 30px rgba(37,99,235,.06);
     }
     .skill-card-title {
       font-size: .75rem;
@@ -404,11 +425,11 @@
     .cert-tag.active {
       border-color: var(--green);
       color: var(--green);
-      background: rgba(57,255,20,.06);
+      background: rgba(37,99,235,.06);
     }
     .cert-tag.wip {
-      border-color: #f59e0b;
-      color: #f59e0b;
+      border-color: #d97706;
+      color: #d97706;
       background: rgba(245,158,11,.06);
     }
 
@@ -444,7 +465,7 @@
       background: var(--green);
       border-radius: 50%;
       border: 3px solid var(--dark);
-      box-shadow: 0 0 0 4px rgba(57,255,20,.15);
+      box-shadow: 0 0 0 4px rgba(37,99,235,.15);
     }
     .timeline-date {
       font-family: var(--mono);
@@ -468,8 +489,8 @@
       gap: .4rem;
     }
     .tl-badge {
-      background: rgba(57,255,20,.1);
-      border: 1px solid rgba(57,255,20,.2);
+      background: rgba(37,99,235,.1);
+      border: 1px solid rgba(37,99,235,.2);
       border-radius: 3px;
       padding: .1rem .5rem;
       font-size: .7rem;
@@ -516,8 +537,8 @@
     }
     .accordion-item:hover,
     .accordion-item.open {
-      border-color: rgba(57,255,20,.35);
-      box-shadow: 0 0 20px rgba(57,255,20,.05);
+      border-color: rgba(37,99,235,.35);
+      box-shadow: 0 0 20px rgba(37,99,235,.05);
     }
     .accordion-trigger {
       width: 100%;
@@ -532,14 +553,14 @@
       font-family: var(--font);
       transition: background .2s;
     }
-    .accordion-trigger:hover { background: rgba(57,255,20,.03); }
+    .accordion-trigger:hover { background: rgba(37,99,235,.03); }
 
     .acc-dot {
       width: 12px; height: 12px;
       background: var(--green);
       border-radius: 50%;
       flex-shrink: 0;
-      box-shadow: 0 0 8px rgba(57,255,20,.4);
+      box-shadow: 0 0 8px rgba(37,99,235,.4);
     }
     .acc-title {
       flex: 1;
@@ -572,7 +593,7 @@
       background: var(--green);
     }
     .acc-eye svg { width: 13px; height: 13px; }
-    .accordion-item.open .acc-eye svg { stroke: #000; }
+    .accordion-item.open .acc-eye svg { stroke: #fff; }
 
     .accordion-body {
       max-height: 0;
@@ -602,14 +623,14 @@
       font-size: .72rem;
       font-family: var(--mono);
       color: var(--green);
-      border: 1px solid rgba(57,255,20,.2);
+      border: 1px solid rgba(37,99,235,.2);
     }
     .acc-link {
       display: inline-flex;
       align-items: center;
       gap: .4rem;
-      background: rgba(57,255,20,.06);
-      border: 1px solid rgba(57,255,20,.25);
+      background: rgba(37,99,235,.06);
+      border: 1px solid rgba(37,99,235,.25);
       border-radius: 6px;
       padding: .4rem .9rem;
       font-size: .78rem;
@@ -620,7 +641,7 @@
       transition: background .2s, border-color .2s;
     }
     .acc-link:hover {
-      background: rgba(57,255,20,.12);
+      background: rgba(37,99,235,.12);
       border-color: var(--green);
     }
     .acc-link svg { width: 14px; height: 14px; }
@@ -642,7 +663,7 @@
       padding: 1.8rem;
       transition: border-color .3s, transform .3s;
     }
-    .edu-card:hover { border-color: rgba(57,255,20,.4); transform: translateY(-3px); }
+    .edu-card:hover { border-color: rgba(37,99,235,.4); transform: translateY(-3px); }
     .edu-school {
       font-size: .75rem;
       color: var(--green);
@@ -708,7 +729,7 @@
     .contact-link:hover {
       border-color: var(--green);
       color: var(--green);
-      background: rgba(57,255,20,.05);
+      background: rgba(37,99,235,.05);
     }
     .contact-link svg { width: 16px; height: 16px; }
 
@@ -731,8 +752,8 @@
       50%       { opacity: 0; }
     }
     @keyframes pulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(57,255,20,.5); }
-      70%       { box-shadow: 0 0 0 7px rgba(57,255,20,0); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37,99,235,.5); }
+      70%       { box-shadow: 0 0 0 7px rgba(37,99,235,0); }
     }
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(30px); }
@@ -770,9 +791,9 @@
       border-radius: 2px 0 0 2px;
     }
     .synthese-card:hover {
-      border-color: rgba(57,255,20,.35);
+      border-color: rgba(37,99,235,.35);
       transform: translateY(-3px);
-      box-shadow: 0 10px 25px rgba(57,255,20,.06);
+      box-shadow: 0 10px 25px rgba(37,99,235,.06);
     }
     .synthese-icon {
       font-size: 1.6rem;
@@ -797,8 +818,8 @@
       letter-spacing: .5px;
     }
     .synthese-projects span {
-      background: rgba(57,255,20,.08);
-      border: 1px solid rgba(57,255,20,.2);
+      background: rgba(37,99,235,.08);
+      border: 1px solid rgba(37,99,235,.2);
       border-radius: 4px;
       padding: .15rem .5rem;
       margin-right: .3rem;
@@ -833,7 +854,7 @@
       transition: border-color .3s, transform .3s;
     }
     .veille-card:hover {
-      border-color: rgba(57,255,20,.35);
+      border-color: rgba(37,99,235,.35);
       transform: translateY(-3px);
     }
     .veille-card-header {
@@ -1392,6 +1413,34 @@
   </div>
   <div class="accordion-wrap">
 
+    <!-- Projet BTS : infrastructure conteneurisée -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Projet BTS — Infrastructure de services conteneurisée (Docker)</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Déploiement avec Docker Compose d'une infrastructure de services pour une petite structure : GLPI et MariaDB pour la gestion de parc, Nginx Proxy Manager comme unique point d'entrée, Uptime Kuma pour la supervision et Portainer pour l'administration. Base de données isolée sur un réseau interne, comptes par défaut supprimés, sauvegarde et restauration testées, analyse de vulnérabilités avec Trivy (−55 % de failles sur Uptime Kuma grâce à une image minimale) et HTTPS avec une autorité de certification locale.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">Docker Compose</span>
+            <span class="acc-tag">GLPI</span>
+            <span class="acc-tag">MariaDB</span>
+            <span class="acc-tag">Reverse proxy</span>
+            <span class="acc-tag">Uptime Kuma</span>
+            <span class="acc-tag">Trivy</span>
+            <span class="acc-tag">HTTPS / PKI</span>
+          </div>
+          <a href="documents/Compte_rendu_Projet_Docker.pdf" class="acc-link" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Compte rendu complet (.pdf)
+          </a>
+        </div>
+      </div>
+    </div>
+
     <!-- Projet Semestre 1 -->
     <div class="accordion-item">
       <button class="accordion-trigger">
@@ -1759,39 +1808,39 @@
 
     <!-- ── PARTIE 2 : L'IA comme arme offensive ─────────────── -->
     <div style="margin-bottom:2.5rem">
-      <h3 style="font-family:var(--mono);font-size:.8rem;color:#f87171;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">02 — L'IA comme arme offensive</h3>
+      <h3 style="font-family:var(--mono);font-size:.8rem;color:#dc2626;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">02 — L'IA comme arme offensive</h3>
       <div class="veille-grid">
 
-        <div class="veille-card" style="border-color:rgba(248,113,113,.25)">
+        <div class="veille-card" style="border-color:rgba(220,38,38,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(248,113,113,.1)">🎣</div>
+            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">🎣</div>
             <div>
               <div class="veille-card-title">Phishing & Social Engineering par IA</div>
-              <div class="veille-card-sub" style="color:#f87171">Menace critique</div>
+              <div class="veille-card-sub" style="color:#dc2626">Menace critique</div>
             </div>
           </div>
           <p>Les LLM (Large Language Models) comme GPT permettent de générer des e-mails de phishing quasi indétectables, personnalisés à grande échelle grâce au scraping de réseaux sociaux. Les campagnes de spear phishing assistées par IA affichent un taux de clic 3 à 5 fois supérieur aux campagnes classiques. Le vishing (voice phishing) avec clonage vocal par IA est en forte hausse depuis 2024.</p>
           <div class="veille-sources">Sources : <a href="https://www.cert.ssi.gouv.fr" target="_blank">CERT-FR</a>, <a href="https://www.europol.europa.eu" target="_blank">Europol (rapport 2025)</a></div>
         </div>
 
-        <div class="veille-card" style="border-color:rgba(248,113,113,.25)">
+        <div class="veille-card" style="border-color:rgba(220,38,38,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(248,113,113,.1)">🦠</div>
+            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">🦠</div>
             <div>
               <div class="veille-card-title">Malwares polymorphes & évasion IA</div>
-              <div class="veille-card-sub" style="color:#f87171">Menace émergente</div>
+              <div class="veille-card-sub" style="color:#dc2626">Menace émergente</div>
             </div>
           </div>
           <p>L'IA permet de créer des malwares capables de muter leur code automatiquement pour échapper à la détection (polymorphisme avancé). Les techniques d'adversarial AI exploitent les faiblesses des modèles de détection eux-mêmes, en injectant des perturbations subtiles dans les échantillons pour tromper les classifieurs. La frontière entre attaque et défense devient une course algorithmique.</p>
           <div class="veille-sources">Sources : <a href="https://www.ssi.gouv.fr" target="_blank">ANSSI</a>, <a href="https://attack.mitre.org" target="_blank">MITRE ATT&amp;CK</a></div>
         </div>
 
-        <div class="veille-card" style="border-color:rgba(248,113,113,.25)">
+        <div class="veille-card" style="border-color:rgba(220,38,38,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(248,113,113,.1)">🎭</div>
+            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">🎭</div>
             <div>
               <div class="veille-card-title">Deepfakes & usurpation d'identité</div>
-              <div class="veille-card-sub" style="color:#f87171">Menace en croissance</div>
+              <div class="veille-card-sub" style="color:#dc2626">Menace en croissance</div>
             </div>
           </div>
           <p>Les deepfakes audio et vidéo atteignent un réalisme inédit : en 2024, une entreprise de Hong Kong a perdu 25 M$ suite à un appel vidéo falsifié par IA imitant le directeur financier. Les outils de génération sont désormais accessibles à tous, rendant l'usurpation d'identité possible sans compétences techniques avancées. La vérification multi-facteurs et les protocoles de confirmation deviennent critiques.</p>
@@ -1803,27 +1852,27 @@
 
     <!-- ── PARTIE 3 : Enjeux & perspectives ─────────────────── -->
     <div style="margin-bottom:2.5rem">
-      <h3 style="font-family:var(--mono);font-size:.8rem;color:#60a5fa;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">03 — Enjeux & perspectives</h3>
+      <h3 style="font-family:var(--mono);font-size:.8rem;color:#0891b2;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">03 — Enjeux & perspectives</h3>
       <div class="veille-grid">
 
-        <div class="veille-card" style="border-color:rgba(96,165,250,.25)">
+        <div class="veille-card" style="border-color:rgba(8,145,178,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(96,165,250,.1)">⚖️</div>
+            <div class="veille-card-icon" style="background:rgba(8,145,178,.1)">⚖️</div>
             <div>
               <div class="veille-card-title">Réglementation : AI Act & NIS2</div>
-              <div class="veille-card-sub" style="color:#60a5fa">Europe</div>
+              <div class="veille-card-sub" style="color:#0891b2">Europe</div>
             </div>
           </div>
           <p>L'AI Act européen (2024) impose un cadre de classification des risques pour les systèmes d'IA, avec des obligations renforcées pour les usages « à haut risque » comme la cybersécurité. Combiné à la directive NIS2, il oblige les entreprises à documenter et auditer leurs systèmes de détection basés sur l'IA, garantir la traçabilité des décisions automatisées et prévoir un contrôle humain sur les réponses automatiques aux incidents.</p>
           <div class="veille-sources">Sources : <a href="https://www.ssi.gouv.fr" target="_blank">ANSSI</a>, <a href="https://digital-strategy.ec.europa.eu" target="_blank">Commission européenne</a></div>
         </div>
 
-        <div class="veille-card" style="border-color:rgba(96,165,250,.25)">
+        <div class="veille-card" style="border-color:rgba(8,145,178,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(96,165,250,.1)">💼</div>
+            <div class="veille-card-icon" style="background:rgba(8,145,178,.1)">💼</div>
             <div>
               <div class="veille-card-title">Impact sur le métier de technicien</div>
-              <div class="veille-card-sub" style="color:#60a5fa">Évolution des compétences</div>
+              <div class="veille-card-sub" style="color:#0891b2">Évolution des compétences</div>
             </div>
           </div>
           <p>L'IA ne remplace pas le technicien réseau/système mais transforme son rôle : les tâches de monitoring répétitives sont automatisées, ce qui recentre le métier sur l'analyse, la configuration des outils IA, la réponse aux incidents complexes et la gouvernance. Les compétences recherchées évoluent vers la compréhension des modèles de détection, la gestion des alertes IA et la capacité à distinguer les faux positifs. Les certifications intègrent désormais des modules IA (CompTIA Security+ SY0-701, CCNA CyberOps).</p>
@@ -1884,8 +1933,8 @@
       <div class="edu-degree">Technicien d'assistance en informatique</div>
       <div class="edu-period">Janvier 2024 – Mai 2024</div>
     </div>
-    <div class="edu-card" style="border-color:rgba(57,255,20,.3); background:rgba(57,255,20,.03)">
-      <div class="edu-school" style="color:#f59e0b">🔎 En cours</div>
+    <div class="edu-card" style="border-color:rgba(37,99,235,.3); background:rgba(37,99,235,.03)">
+      <div class="edu-school" style="color:#d97706">🔎 En cours</div>
       <div class="edu-degree">CompTIA Security+ &amp; CCNA1</div>
       <div class="edu-period">Certifications professionnelles</div>
     </div>
@@ -1929,6 +1978,7 @@
 /* ── 1. MATRIX CANVAS ─────────────────────────────────────── */
 (function () {
   const canvas = document.getElementById('matrix-canvas');
+  if (!canvas || getComputedStyle(canvas).display === 'none') return;
   const ctx    = canvas.getContext('2d');
   let cols, drops;
 
@@ -2072,6 +2122,13 @@ document.querySelectorAll('.nav-links a').forEach(a =>
     observer.observe(c);
   });
 })();
+
+/* ── 7b. AFFICHAGE DE SECOURS ─────────────────────────────── */
+window.addEventListener('load', () => setTimeout(() => {
+  document.querySelectorAll('.timeline-item').forEach(el => el.classList.add('visible'));
+  document.querySelectorAll('.accordion-item').forEach(el => { el.style.opacity = '1'; el.style.transform = 'none'; });
+  document.querySelectorAll('.skill-bar').forEach(b => { if (!b.style.width) b.style.width = b.dataset.width + '%'; });
+}, 2500));
 
 /* ── 8. SMOOTH ACTIVE NAV LINK ────────────────────────────── */
 (function () {
