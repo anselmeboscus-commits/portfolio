@@ -13,15 +13,15 @@
 
     :root {
       /* Thème « Aurore de nuit » : --green = accent violet, --green2 = rose, --white = titres */
-      --green:   #a78bfa;
+      --green:   #c4b5fd;
       --green2:  #f472b6;
       --dark:    #0c0918;
-      --dark2:   rgba(20,14,40,.45);
+      --dark2:   rgba(12,9,24,.55);
       --dark3:   rgba(255,255,255,.05);
-      --card:    rgba(30,22,60,.55);
+      --card:    rgba(17,12,34,.86);
       --border:  rgba(167,139,250,.18);
-      --text:    #d4cdea;
-      --muted:   #9c94bc;
+      --text:    #eeeaf9;
+      --muted:   #c9c1e4;
       --white:   #f6f3ff;
       --grad:    linear-gradient(120deg, #8b5cf6 0%, #c026d3 50%, #ec4899 100%);
       --font:    'Inter', 'Segoe UI', system-ui, sans-serif;
@@ -1101,16 +1101,16 @@
     html { background: #0c0918; color-scheme: dark; }
     body {
       background:
-        radial-gradient(900px 620px at 85% -8%, rgba(236,72,153,.22), transparent 60%),
-        radial-gradient(900px 640px at -10% 10%, rgba(139,92,246,.30), transparent 62%),
-        radial-gradient(1000px 700px at 50% 115%, rgba(99,102,241,.22), transparent 60%),
-        radial-gradient(rgba(196,181,253,.10) 1px, transparent 1.3px) 0 0 / 26px 26px,
+        radial-gradient(900px 620px at 85% -8%, rgba(236,72,153,.14), transparent 60%),
+        radial-gradient(900px 640px at -10% 10%, rgba(139,92,246,.20), transparent 62%),
+        radial-gradient(1000px 700px at 50% 115%, rgba(99,102,241,.14), transparent 60%),
+        radial-gradient(rgba(196,181,253,.06) 1px, transparent 1.3px) 0 0 / 26px 26px,
         linear-gradient(180deg, #0c0918 0%, #120c26 50%, #0c0918 100%);
       background-attachment: fixed;
     }
     body::before, body::after {
       content: ""; position: fixed; z-index: 0; pointer-events: none;
-      width: 560px; height: 560px; border-radius: 50%; filter: blur(110px); opacity: .38;
+      width: 560px; height: 560px; border-radius: 50%; filter: blur(120px); opacity: .22;
     }
     body::before { top: 22%; right: -180px; background: #7c3aed; animation: drift 22s ease-in-out infinite alternate; }
     body::after  { bottom: -140px; left: -160px; background: #db2777; animation: drift 26s ease-in-out infinite alternate-reverse; }
@@ -1179,6 +1179,12 @@
     ::-webkit-scrollbar-track { background: #0c0918; }
     ::-webkit-scrollbar-thumb { background: var(--grad); }
     ::selection { background: #c026d3; color: #fff; }
+    /* Lisibilité renforcée */
+    p, li, td { color: var(--text); }
+    .veille-card-sub, .acc-tag, .tag, .skill-chip { color: #e9e3ff; }
+    .section-label { color: #f0abfc; }
+    .hero-desc, .acc-desc, .ent-desc { color: #f1edfb; }
+    .ap-intro p, .veille-intro { text-shadow: 0 1px 12px rgba(12,9,24,.6); }
   </style>
 </head>
 <body>
