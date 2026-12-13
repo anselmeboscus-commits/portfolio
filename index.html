@@ -996,6 +996,8 @@
     /* ─── RESPONSIVE ────────────────────────────────────────────── */
     /* ─── AP / MISSIONS ──────────────────────────────────────────── */
     #professionnel { background: var(--dark2); max-width: 100%; }
+    #projet-docker { max-width: 100%; }
+    .ap-intro .acc-link { display: inline-flex; }
     .ap-intro {
       max-width: 1100px;
       margin: 0 auto 2.5rem;
@@ -1075,9 +1077,10 @@
     <li><a href="#experience">Expériences</a></li>
     <li><a href="#projects">Projets</a></li>
     <li><a href="#professionnel">AP BioTech</a></li>
+    <li><a href="#projet-docker">Projet Docker</a></li>
     <li><a href="#veille">Veille</a></li>
     <li><a href="#education">Formation</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="#contact">CV</a></li>
   </ul>
   <div class="hamburger" id="hamburger" aria-label="Menu">
     <span></span><span></span><span></span>
@@ -1109,9 +1112,9 @@
       <span class="tag">Rigoureux</span>
     </div>
     <div class="hero-cta fade-up delay-5">
-      <a href="#contact" class="btn btn-primary">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.4 2 2 0 0 1 3.58 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.96-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        Me contacter
+      <a href="documents/CV_Anselme_Boscus.pdf" class="btn btn-primary" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Télécharger mon CV
       </a>
       <a href="#experience" class="btn btn-outline">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 8 12 12 14 14"/></svg>
@@ -1139,12 +1142,12 @@
           <div class="value">Paris, France</div>
         </div>
         <div class="info-item">
-          <div class="label">Email</div>
-          <div class="value" style="font-size:.8rem">anselmeboscus@gmail.com</div>
+          <div class="label">Formation</div>
+          <div class="value">BTS SIO SISR</div>
         </div>
         <div class="info-item">
-          <div class="label">Téléphone</div>
-          <div class="value">06 36 14 98 46</div>
+          <div class="label">CV</div>
+          <div class="value"><a href="documents/CV_Anselme_Boscus.pdf" target="_blank" style="color:var(--green);text-decoration:none">Télécharger (.pdf)</a></div>
         </div>
         <div class="info-item">
           <div class="label">Disponibilité</div>
@@ -1169,7 +1172,7 @@
           <div><span class="t-out">→ </span><span class="t-val">2025 – 2027</span></div>
           <div>&nbsp;</div>
           <div><span class="t-prompt">anselme@ipssi:~$ </span><span class="t-cmd">ls certifications/</span></div>
-          <div><span class="t-out">CNIL  ANSSI  SECURITY+[wip]  CCNA1[wip]</span></div>
+          <div><span class="t-out">CNIL  ANSSI  CCNA[wip]</span></div>
           <div>&nbsp;</div>
           <div><span class="t-prompt">anselme@ipssi:~$ </span><span class="t-cmd">echo $DISPONIBILITE</span></div>
           <div><span class="t-val">Alternance — Septembre 2026 ✓</span></div>
@@ -1240,10 +1243,6 @@
           <div class="skill-bar-bg"><div class="skill-bar" data-width="75"></div></div>
         </div>
         <div class="skill-item">
-          <div class="skill-info"><span class="skill-name">HTML5 / CSS3</span><span class="skill-pct">70%</span></div>
-          <div class="skill-bar-bg"><div class="skill-bar" data-width="70"></div></div>
-        </div>
-        <div class="skill-item">
           <div class="skill-info"><span class="skill-name">Python</span><span class="skill-pct">55%</span></div>
           <div class="skill-bar-bg"><div class="skill-bar" data-width="55"></div></div>
         </div>
@@ -1259,8 +1258,7 @@
       <div class="cert-tags">
         <span class="cert-tag active">CNIL</span>
         <span class="cert-tag active">ANSSI</span>
-        <span class="cert-tag wip">CompTIA Security+ (en cours)</span>
-        <span class="cert-tag wip">CCNA1 (en cours)</span>
+        <span class="cert-tag wip">CCNA (en préparation)</span>
       </div>
     </div>
 
@@ -1355,6 +1353,22 @@
 
       <div class="timeline-item">
         <div class="timeline-dot"></div>
+        <div class="timeline-date">Octobre 2026 – Décembre 2026</div>
+        <div class="timeline-role">Projet BTS — Infrastructure de services conteneurisée</div>
+        <div class="timeline-org">
+          Docker Desktop
+          <span class="tl-badge">Projet</span>
+        </div>
+        <ul class="timeline-tasks">
+          <li>Déploiement avec Docker Compose de GLPI, MariaDB, Nginx Proxy Manager, Uptime Kuma et Portainer.</li>
+          <li>Sécurisation : base de données isolée sur un réseau interne, comptes par défaut désactivés, HTTPS avec une autorité de certification locale.</li>
+          <li>Exploitation : supervision avec test de panne, sauvegarde et restauration de la base testées.</li>
+          <li>Analyse de vulnérabilités avec Trivy : −55 % de failles sur Uptime Kuma grâce à une image minimale.</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
         <div class="timeline-date">Avril 2026 – Juin 2026</div>
         <div class="timeline-role">Stagiaire BTS SIO</div>
         <div class="timeline-org">
@@ -1385,21 +1399,6 @@
         </ul>
       </div>
 
-      <div class="timeline-item">
-        <div class="timeline-dot"></div>
-        <div class="timeline-date">Depuis novembre 2025</div>
-        <div class="timeline-role">Lab de Cybersécurité personnel</div>
-        <div class="timeline-org">
-          Projet Personnel — VirtualBox
-          <span class="tl-badge">Personnel</span>
-        </div>
-        <ul class="timeline-tasks">
-          <li>Kali Linux (l'Attaquant) : pratique des tests d'intrusion et exploration des vecteurs d'attaque.</li>
-          <li>Metasploitable 2 (la Victime) : cible intentionnellement vulnérable pour expérimenter les exploits.</li>
-          <li>OPNsense (le Défenseur) : pare-feu robuste pour sécuriser le réseau, analyser le trafic et bloquer les menaces.</li>
-        </ul>
-      </div>
-
     </div>
   </div>
 </section>
@@ -1412,34 +1411,6 @@
     <div class="section-line"></div>
   </div>
   <div class="accordion-wrap">
-
-    <!-- Projet BTS : infrastructure conteneurisée -->
-    <div class="accordion-item">
-      <button class="accordion-trigger">
-        <span class="acc-dot"></span>
-        <span class="acc-title">Projet BTS — Infrastructure de services conteneurisée (Docker)</span>
-        <span class="acc-arrow">▼</span>
-        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
-      </button>
-      <div class="accordion-body">
-        <div class="acc-content">
-          <p class="acc-desc">Déploiement avec Docker Compose d'une infrastructure de services pour une petite structure : GLPI et MariaDB pour la gestion de parc, Nginx Proxy Manager comme unique point d'entrée, Uptime Kuma pour la supervision et Portainer pour l'administration. Base de données isolée sur un réseau interne, comptes par défaut supprimés, sauvegarde et restauration testées, analyse de vulnérabilités avec Trivy (−55 % de failles sur Uptime Kuma grâce à une image minimale) et HTTPS avec une autorité de certification locale.</p>
-          <div class="acc-tags">
-            <span class="acc-tag">Docker Compose</span>
-            <span class="acc-tag">GLPI</span>
-            <span class="acc-tag">MariaDB</span>
-            <span class="acc-tag">Reverse proxy</span>
-            <span class="acc-tag">Uptime Kuma</span>
-            <span class="acc-tag">Trivy</span>
-            <span class="acc-tag">HTTPS / PKI</span>
-          </div>
-          <a href="documents/Compte_rendu_Projet_Docker.pdf" class="acc-link" target="_blank">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Compte rendu complet (.pdf)
-          </a>
-        </div>
-      </div>
-    </div>
 
     <!-- Projet Semestre 1 -->
     <div class="accordion-item">
@@ -1518,7 +1489,7 @@
       </button>
       <div class="accordion-body">
         <div class="acc-content">
-          <p class="acc-desc">Projet personnel d'infrastructure lancé depuis novembre 2025 : montage d'un homelab complet avec machines virtuelles dédiées à la pratique de la cybersécurité offensive (Kali, Metasploit) et défensive (OPNsense, Suricata). Objectif : simuler des scénarios d'attaque et de défense en environnement contrôlé pour se préparer aux certifications CCNA et Security+.</p>
+          <p class="acc-desc">Projet personnel d'infrastructure lancé depuis novembre 2025 : montage d'un homelab complet avec machines virtuelles dédiées à la pratique de la cybersécurité offensive (Kali, Metasploit) et défensive (OPNsense, Suricata). Objectif : simuler des scénarios d'attaque et de défense en environnement contrôlé pour se préparer à la certification CCNA.</p>
           <div class="acc-tags">
             <span class="acc-tag">VirtualBox</span>
             <span class="acc-tag">Kali Linux</span>
@@ -1752,131 +1723,323 @@
   </div>
 </section>
 
+<!-- ─── PROJET DOCKER ─────────────────────────────────────────── -->
+<section id="projet-docker">
+  <div class="section-header" style="text-align:center">
+    <span class="section-label">// projet bts</span>
+    <h2 class="section-title">Infrastructure de services conteneurisée</h2>
+    <div class="section-line" style="margin:.8rem auto 0"></div>
+  </div>
+
+  <div class="ap-intro">
+    <p>Déploiement, sur un seul poste, des services informatiques d'une petite structure : <strong style="color:var(--white)">GLPI</strong> pour la gestion de parc, un reverse proxy, la supervision et l'administration des conteneurs. Chaque étape a été sécurisée puis vérifiée par un test.</p>
+    <div class="ap-context">
+      <div class="ap-context-item">
+        <span class="ctx-label">Contexte</span>
+        <span class="ctx-value">Projet BTS SIO SISR</span>
+      </div>
+      <div class="ap-context-item">
+        <span class="ctx-label">Période</span>
+        <span class="ctx-value">Octobre – Décembre 2026</span>
+      </div>
+      <div class="ap-context-item">
+        <span class="ctx-label">Environnement</span>
+        <span class="ctx-value">Docker Desktop · WSL2</span>
+      </div>
+      <div class="ap-context-item">
+        <span class="ctx-label">Domaine</span>
+        <span class="ctx-value">Systèmes, réseaux &amp; sécurité</span>
+      </div>
+    </div>
+    <a href="documents/Compte_rendu_Projet_Docker.pdf" class="acc-link" target="_blank" style="margin-top:1.4rem">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Compte rendu complet (.pdf)
+    </a>
+  </div>
+
+  <div class="accordion-wrap">
+
+    <!-- ÉTAPE 1 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Étape 1 — Déploiement de la stack</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Toute l'infrastructure est décrite dans un seul fichier docker-compose.yml : cinq conteneurs, deux réseaux et six volumes persistants. Les mots de passe sont séparés dans un fichier .env, et un contrôle de santé fait attendre GLPI tant que la base de données n'est pas prête.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">Docker Compose</span>
+            <span class="acc-tag">WSL2</span>
+            <span class="acc-tag">Volumes</span>
+            <span class="acc-tag">Healthcheck</span>
+            <span class="acc-tag">.env</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÉTAPE 2 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Étape 2 — Reverse proxy et segmentation réseau</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Nginx Proxy Manager est le seul point d'entrée web (ports 80 et 443). GLPI et Uptime Kuma ne publient aucun port, la base MariaDB reste sur un réseau interne sans accès extérieur, et les interfaces d'administration n'écoutent que sur le poste local.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">Nginx Proxy Manager</span>
+            <span class="acc-tag">Réseau internal</span>
+            <span class="acc-tag">DNS Docker</span>
+            <span class="acc-tag">Exposition minimale</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÉTAPE 3 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Étape 3 — Sécurisation des accès</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Comptes par défaut de GLPI désactivés, mot de passe distinct par service, réauthentification avant les actions sensibles et jeton d'installation exigé par Portainer. Une image obsolète d'Uptime Kuma a aussi été remplacée par une version maintenue.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">GLPI</span>
+            <span class="acc-tag">Portainer</span>
+            <span class="acc-tag">Comptes par défaut</span>
+            <span class="acc-tag">Moindre privilège</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÉTAPE 4 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Étape 4 — Supervision et test de panne</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Uptime Kuma surveille GLPI, MariaDB et le proxy toutes les 60 secondes. Un arrêt volontaire de GLPI a été détecté en moins d'une minute, puis le retour à la normale a été constaté après redémarrage.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">Uptime Kuma</span>
+            <span class="acc-tag">Sondes HTTP / TCP</span>
+            <span class="acc-tag">Disponibilité</span>
+            <span class="acc-tag">Test de panne</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÉTAPE 5 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Étape 5 — Sauvegarde et restauration</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Deux scripts automatisent l'export et la restauration de la base GLPI, avec contrôle de taille, rétention de 7 jours et confirmation avant écrasement. Test complet : un ticket créé, sauvegardé, supprimé définitivement puis restauré.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">mariadb-dump</span>
+            <span class="acc-tag">Scripts .bat</span>
+            <span class="acc-tag">Rétention</span>
+            <span class="acc-tag">Restauration testée</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÉTAPE 6 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Étape 6 — Analyse de vulnérabilités</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Scan des cinq images avec Trivy (version figée) : 984 vulnérabilités hautes ou critiques relevées et classées selon l'exposition réseau de chaque service. Le passage d'Uptime Kuma à l'image slim a supprimé 55 % de ses failles sans perte de fonctionnalité.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">Trivy</span>
+            <span class="acc-tag">CVE</span>
+            <span class="acc-tag">Image slim</span>
+            <span class="acc-tag">Risque résiduel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ÉTAPE 7 -->
+    <div class="accordion-item">
+      <button class="accordion-trigger">
+        <span class="acc-dot"></span>
+        <span class="acc-title">Étape 7 — Chiffrement HTTPS</span>
+        <span class="acc-arrow">▼</span>
+        <span class="acc-eye"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span>
+      </button>
+      <div class="accordion-body">
+        <div class="acc-content">
+          <p class="acc-desc">Création d'une autorité de certification locale avec mkcert et d'un certificat unique couvrant glpi.localhost et kuma.localhost (extension SAN). Le proxy force le HTTPS et assure la terminaison TLS ; le navigateur affiche la connexion comme sécurisée.</p>
+          <div class="acc-tags">
+            <span class="acc-tag">mkcert</span>
+            <span class="acc-tag">PKI</span>
+            <span class="acc-tag">TLS</span>
+            <span class="acc-tag">SAN</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <!-- ─── VEILLE TECHNOLOGIQUE ───────────────────────────────────── -->
 <section id="veille">
   <div class="veille-wrap">
     <div class="section-header" style="text-align:center">
       <span class="section-label">// veille technologique</span>
-      <h2 class="section-title">IA & Cybersécurité</h2>
+      <h2 class="section-title">Cyberattaque contre l'AFP — novembre 2026</h2>
       <div class="section-line" style="margin:.8rem auto 0"></div>
     </div>
-    <p class="veille-intro">L'intelligence artificielle redéfinit en profondeur le paysage de la cybersécurité. Elle renforce la défense des systèmes d'information, mais elle arme aussi les attaquants de techniques inédites. Voici un état des lieux structuré de cette double révolution.</p>
+    <p class="veille-intro">Dans la nuit du 25 au 26 novembre 2026, l'Agence France-Presse a subi une intrusion sur <strong style="color:var(--white)">AFP Forum</strong>, la plateforme où les médias abonnés téléchargent ses dépêches, photos et vidéos. L'agence a isolé la plateforme dès la détection : un cas concret de réponse à incident, que je suis depuis l'annonce.</p>
 
-    <!-- ── PARTIE 1 : L'IA au service de la défense ──────────── -->
+    <!-- ── PARTIE 1 : Les faits ──────────────────────────────── -->
     <div style="margin-bottom:2.5rem">
-      <h3 style="font-family:var(--mono);font-size:.8rem;color:var(--green);letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">01 — L'IA au service de la défense</h3>
+      <h3 style="font-family:var(--mono);font-size:.8rem;color:var(--green);letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">01 — Les faits</h3>
       <div class="veille-grid">
 
         <div class="veille-card">
           <div class="veille-card-header">
-            <div class="veille-card-icon">🔍</div>
+            <div class="veille-card-icon">🕐</div>
             <div>
-              <div class="veille-card-title">Détection comportementale (UEBA)</div>
-              <div class="veille-card-sub">User & Entity Behavior Analytics</div>
+              <div class="veille-card-title">26 novembre, 1 h 30</div>
+              <div class="veille-card-sub">Intrusion et isolement</div>
             </div>
           </div>
-          <p>Les SIEM de nouvelle génération (Microsoft Sentinel, Splunk, Elastic SIEM) exploitent le machine learning pour modéliser le comportement normal de chaque utilisateur et détecter les anomalies en temps réel : connexions inhabituelles, exfiltration de données, mouvements latéraux. Cette approche réduit les faux positifs de 60 à 80% par rapport aux règles statiques.</p>
-          <div class="veille-sources">Sources : <a href="https://www.gartner.com" target="_blank">Gartner</a>, <a href="https://learn.microsoft.com/fr-fr/azure/sentinel/" target="_blank">Microsoft Sentinel Docs</a></div>
+          <p>L'attaque commence vers 1 h 30, heure de Paris, et vise AFP Forum. Selon la direction : « Dès la détection de l'intrusion, nos équipes ont isolé la plateforme pour la protéger. » Le service est coupé par précaution.</p>
+          <div class="veille-sources">Source : <a href="https://www.journaldunet.com/business/1559219-une-cyberattaque-rend-provisoirement-inaccessible-la-plateforme-afp-forum/" target="_blank">Journal du Net, 27/11/2026</a></div>
         </div>
+
 
         <div class="veille-card">
           <div class="veille-card-header">
-            <div class="veille-card-icon">🤖</div>
+            <div class="veille-card-icon">🔎</div>
             <div>
-              <div class="veille-card-title">SOC automatisé & SOAR</div>
-              <div class="veille-card-sub">Security Orchestration, Automation & Response</div>
+              <div class="veille-card-title">27 novembre</div>
+              <div class="veille-card-sub">Enquête et solutions de repli</div>
             </div>
           </div>
-          <p>Les plateformes SOAR (Palo Alto XSOAR, Splunk SOAR) utilisent l'IA pour automatiser le triage des alertes de sécurité, enrichir les IOC (Indicators of Compromise) et déclencher des playbooks de réponse automatique. Un SOC augmenté par IA peut traiter des milliers d'alertes/jour là où une équipe humaine en gère quelques centaines, réduisant le MTTR (Mean Time To Respond) de plusieurs heures à quelques minutes.</p>
-          <div class="veille-sources">Sources : <a href="https://thehackernews.com" target="_blank">The Hacker News</a>, <a href="https://www.paloaltonetworks.com" target="_blank">Palo Alto Networks</a></div>
+          <p>L'AFP mène des analyses techniques avec des experts extérieurs et propose des solutions de repli à ses clients. Elle dit n'avoir « aucun élément sur l'identité des auteurs ». Aucune revendication n'est confirmée.</p>
+          <div class="veille-sources">Source : <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne" target="_blank">Le Monde Informatique, 27/11/2026</a></div>
         </div>
+
 
         <div class="veille-card">
           <div class="veille-card-header">
-            <div class="veille-card-icon">🌐</div>
+            <div class="veille-card-icon">📅</div>
             <div>
-              <div class="veille-card-title">NDR — Analyse réseau par IA</div>
-              <div class="veille-card-sub">Network Detection & Response</div>
+              <div class="veille-card-title">2 décembre</div>
+              <div class="veille-card-sub">Réouverture repoussée</div>
             </div>
           </div>
-          <p>Des solutions comme Darktrace ou Vectra AI analysent le trafic réseau avec des algorithmes de deep learning non supervisé pour détecter les menaces inconnues (zero-day, APT) sans signature. L'IA construit un modèle du réseau « sain » et alerte en cas de déviation, même sur du trafic chiffré — un atout majeur face à l'usage massif du HTTPS par les attaquants.</p>
-          <div class="veille-sources">Sources : <a href="https://www.darktrace.com" target="_blank">Darktrace</a>, <a href="https://www.lemondeinformatique.fr" target="_blank">Le Monde Informatique</a></div>
+          <p>L'AFP poursuit la sécurisation d'AFP Forum et annonce que la plateforme ne rouvrira pas avant le 7 décembre, soit au moins onze jours d'interruption pour ses clients.</p>
+          <div class="veille-sources">Source : <a href="https://secnum.univ-tours.fr/edition-du-lundi-7-decembre-2026/" target="_blank">Le Monde, 02/12/2026 (revue de presse univ. de Tours)</a></div>
         </div>
 
       </div>
     </div>
 
-    <!-- ── PARTIE 2 : L'IA comme arme offensive ─────────────── -->
+    <!-- ── PARTIE 2 : Analyse ────────────────────────────────── -->
     <div style="margin-bottom:2.5rem">
-      <h3 style="font-family:var(--mono);font-size:.8rem;color:#dc2626;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">02 — L'IA comme arme offensive</h3>
+      <h3 style="font-family:var(--mono);font-size:.8rem;color:#dc2626;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">02 — Analyse de l'incident</h3>
       <div class="veille-grid">
 
         <div class="veille-card" style="border-color:rgba(220,38,38,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">🎣</div>
+            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">🧱</div>
             <div>
-              <div class="veille-card-title">Phishing & Social Engineering par IA</div>
-              <div class="veille-card-sub" style="color:#dc2626">Menace critique</div>
+              <div class="veille-card-title">Confinement d'abord</div>
+              <div class="veille-card-sub">Bonne pratique</div>
             </div>
           </div>
-          <p>Les LLM (Large Language Models) comme GPT permettent de générer des e-mails de phishing quasi indétectables, personnalisés à grande échelle grâce au scraping de réseaux sociaux. Les campagnes de spear phishing assistées par IA affichent un taux de clic 3 à 5 fois supérieur aux campagnes classiques. Le vishing (voice phishing) avec clonage vocal par IA est en forte hausse depuis 2024.</p>
-          <div class="veille-sources">Sources : <a href="https://www.cert.ssi.gouv.fr" target="_blank">CERT-FR</a>, <a href="https://www.europol.europa.eu" target="_blank">Europol (rapport 2025)</a></div>
+          <p>Isoler le service touché avant de chercher la cause limite la propagation à d'autres systèmes. C'est le premier réflexe d'une réponse à incident, même au prix d'une coupure du service.</p>
+          <div class="veille-sources">Source : <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne" target="_blank">Le Monde Informatique, 27/11/2026</a></div>
         </div>
+
 
         <div class="veille-card" style="border-color:rgba(220,38,38,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">🦠</div>
+            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">❓</div>
             <div>
-              <div class="veille-card-title">Malwares polymorphes & évasion IA</div>
-              <div class="veille-card-sub" style="color:#dc2626">Menace émergente</div>
+              <div class="veille-card-title">Ce qui reste inconnu</div>
+              <div class="veille-card-sub">Zones d'ombre</div>
             </div>
           </div>
-          <p>L'IA permet de créer des malwares capables de muter leur code automatiquement pour échapper à la détection (polymorphisme avancé). Les techniques d'adversarial AI exploitent les faiblesses des modèles de détection eux-mêmes, en injectant des perturbations subtiles dans les échantillons pour tromper les classifieurs. La frontière entre attaque et défense devient une course algorithmique.</p>
-          <div class="veille-sources">Sources : <a href="https://www.ssi.gouv.fr" target="_blank">ANSSI</a>, <a href="https://attack.mitre.org" target="_blank">MITRE ATT&amp;CK</a></div>
+          <p>L'AFP n'a confirmé ni vol de données, ni rançongiciel, ni compromission d'autres systèmes. La méthode d'intrusion n'a pas été rendue publique. Une veille sérieuse distingue les faits confirmés des hypothèses.</p>
+          <div class="veille-sources">Source : <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne" target="_blank">Le Monde Informatique, 27/11/2026</a></div>
         </div>
+
 
         <div class="veille-card" style="border-color:rgba(220,38,38,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">🎭</div>
+            <div class="veille-card-icon" style="background:rgba(220,38,38,.1)">🔁</div>
             <div>
-              <div class="veille-card-title">Deepfakes & usurpation d'identité</div>
-              <div class="veille-card-sub" style="color:#dc2626">Menace en croissance</div>
+              <div class="veille-card-title">Un précédent en 2024</div>
+              <div class="veille-card-sub">Récidive</div>
             </div>
           </div>
-          <p>Les deepfakes audio et vidéo atteignent un réalisme inédit : en 2024, une entreprise de Hong Kong a perdu 25 M$ suite à un appel vidéo falsifié par IA imitant le directeur financier. Les outils de génération sont désormais accessibles à tous, rendant l'usurpation d'identité possible sans compétences techniques avancées. La vérification multi-facteurs et les protocoles de confirmation deviennent critiques.</p>
-          <div class="veille-sources">Sources : <a href="https://thehackernews.com" target="_blank">The Hacker News</a>, <a href="https://www.bbc.com" target="_blank">BBC News</a></div>
+          <p>Fin septembre 2024, l'AFP avait déjà subi une cyberattaque touchant une partie des systèmes de transmission de ses contenus. L'agence l'avait notifiée à la CNIL et travaillé avec l'ANSSI. Aucun lien entre les deux attaques n'est établi.</p>
+          <div class="veille-sources">Source : <a href="https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne" target="_blank">Le Monde Informatique, 27/11/2026</a></div>
         </div>
 
       </div>
     </div>
 
-    <!-- ── PARTIE 3 : Enjeux & perspectives ─────────────────── -->
+    <!-- ── PARTIE 3 : Contexte et enseignements ─────────────── -->
     <div style="margin-bottom:2.5rem">
-      <h3 style="font-family:var(--mono);font-size:.8rem;color:#0891b2;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">03 — Enjeux & perspectives</h3>
+      <h3 style="font-family:var(--mono);font-size:.8rem;color:#0891b2;letter-spacing:2px;text-transform:uppercase;margin-bottom:1.2rem">03 — Contexte et enseignements</h3>
       <div class="veille-grid">
 
         <div class="veille-card" style="border-color:rgba(8,145,178,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(8,145,178,.1)">⚖️</div>
+            <div class="veille-card-icon" style="background:rgba(8,145,178,.1)">🇫🇷</div>
             <div>
-              <div class="veille-card-title">Réglementation : AI Act & NIS2</div>
-              <div class="veille-card-sub" style="color:#0891b2">Europe</div>
+              <div class="veille-card-title">Une menace « grave et inédit »</div>
+              <div class="veille-card-sub">Contexte national</div>
             </div>
           </div>
-          <p>L'AI Act européen (2024) impose un cadre de classification des risques pour les systèmes d'IA, avec des obligations renforcées pour les usages « à haut risque » comme la cybersécurité. Combiné à la directive NIS2, il oblige les entreprises à documenter et auditer leurs systèmes de détection basés sur l'IA, garantir la traçabilité des décisions automatisées et prévoir un contrôle humain sur les réponses automatiques aux incidents.</p>
-          <div class="veille-sources">Sources : <a href="https://www.ssi.gouv.fr" target="_blank">ANSSI</a>, <a href="https://digital-strategy.ec.europa.eu" target="_blank">Commission européenne</a></div>
+          <p>Le 19 novembre 2026, le Premier ministre Sébastien Lecornu a jugé la menace cyber à un niveau « grave et inédit ». Le même mois, la FIFA a confirmé une cyberattaque le 25 novembre.</p>
+          <div class="veille-sources">Source : <a href="https://www.techniques-ingenieur.fr/actualite/breves-afp/la-menace-cyber-a-un-niveau-grave-et-inedit-et-rien-ne-laisse-a-penser-que-les-choses-vont-sarranger-dit-lecornu-166321/" target="_blank">AFP via Techniques de l'Ingénieur</a>, <a href="https://selectra.info/telecom/actualites/marche/afp-cyberattaque-2026-afp-forum-hors-ligne" target="_blank">Selectra</a></div>
         </div>
+
 
         <div class="veille-card" style="border-color:rgba(8,145,178,.25)">
           <div class="veille-card-header">
-            <div class="veille-card-icon" style="background:rgba(8,145,178,.1)">💼</div>
+            <div class="veille-card-icon" style="background:rgba(8,145,178,.1)">🛠️</div>
             <div>
-              <div class="veille-card-title">Impact sur le métier de technicien</div>
-              <div class="veille-card-sub" style="color:#0891b2">Évolution des compétences</div>
+              <div class="veille-card-title">Ce que j'en retiens</div>
+              <div class="veille-card-sub">Lien avec mon métier</div>
             </div>
           </div>
-          <p>L'IA ne remplace pas le technicien réseau/système mais transforme son rôle : les tâches de monitoring répétitives sont automatisées, ce qui recentre le métier sur l'analyse, la configuration des outils IA, la réponse aux incidents complexes et la gouvernance. Les compétences recherchées évoluent vers la compréhension des modèles de détection, la gestion des alertes IA et la capacité à distinguer les faux positifs. Les certifications intègrent désormais des modules IA (CompTIA Security+ SY0-701, CCNA CyberOps).</p>
-          <div class="veille-sources">Sources : <a href="https://www.comptia.org" target="_blank">CompTIA</a>, <a href="https://www.it-connect.fr" target="_blank">IT-Connect</a></div>
+          <p>Segmenter les services exposés, superviser pour détecter vite, tester ses sauvegardes et prévoir un mode dégradé pour les utilisateurs. Ce sont les réflexes que j'ai appliqués dans mon projet d'infrastructure conteneurisée.</p>
+          <div class="veille-sources">Source : <a href="#projet-docker">mon projet Docker</a></div>
         </div>
 
       </div>
@@ -1895,8 +2058,8 @@
           <div class="vm-text"><strong>Sources officielles</strong><br>ANSSI, MITRE ATT&CK, ENISA</div>
         </div>
         <div class="vm-item">
-          <div class="vm-icon">🎓</div>
-          <div class="vm-text"><strong>Certifications</strong><br>CompTIA Security+ (SY0-701)</div>
+          <div class="vm-icon">🗞️</div>
+          <div class="vm-text"><strong>Presse spécialisée</strong><br>Le Monde Informatique, LeMagIT, IT-Connect</div>
         </div>
         <div class="vm-item">
           <div class="vm-icon">🧪</div>
@@ -1935,8 +2098,8 @@
     </div>
     <div class="edu-card" style="border-color:rgba(37,99,235,.3); background:rgba(37,99,235,.03)">
       <div class="edu-school" style="color:#d97706">🔎 En cours</div>
-      <div class="edu-degree">CompTIA Security+ &amp; CCNA1</div>
-      <div class="edu-period">Certifications professionnelles</div>
+      <div class="edu-degree">CCNA</div>
+      <div class="edu-period">Certification Cisco, en préparation</div>
     </div>
   </div>
 </section>
@@ -1944,25 +2107,17 @@
 <!-- ─── CONTACT ───────────────────────────────────────────────── -->
 <section id="contact">
   <div class="section-header" style="text-align:center">
-    <span class="section-label">// contact</span>
-    <h2 class="section-title">Travaillons ensemble</h2>
+    <span class="section-label">// cv</span>
+    <h2 class="section-title">Curriculum vitæ</h2>
     <div class="section-line" style="margin:0.8rem auto 0"></div>
   </div>
   <div class="contact-box">
-    <h3>Disponible dès septembre 2026</h3>
-    <p>Je recherche un contrat d'apprentissage de 12 mois.<br>N'hésitez pas à me contacter pour en discuter.</p>
+    <h3>Mon CV</h3>
+    <p>Retrouvez mon parcours, mes compétences et mes projets sur une seule page.</p>
     <div class="contact-links">
-      <a href="mailto:anselmeboscus@gmail.com" class="contact-link">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-        anselmeboscus@gmail.com
-      </a>
-      <a href="tel:+33636149846" class="contact-link">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.4 2 2 0 0 1 3.58 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.29 6.29l.96-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-        06 36 14 98 46
-      </a>
-      <a href="#" class="contact-link">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        Paris, France
+      <a href="documents/CV_Anselme_Boscus.pdf" class="contact-link" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Télécharger mon CV (.pdf)
       </a>
     </div>
   </div>
